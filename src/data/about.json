@@ -1,0 +1,13 @@
+{
+  "eyebrow": "About Me",
+  "title": "A focused developer with a practical mindset",
+  "subtitle": "I enjoy turning ideas into useful, responsive, and easy-to-maintain web applications.",
+  "experienceValue": "2+",
+  "experienceLabel": "Years of learning and building",
+  "journey": "My programming journey started with HTML and CSS, then grew into JavaScript, React, backend APIs, and database-driven applications. I like building projects that solve real problems and teach me something new each time.",
+  "paragraphs": [
+    "I enjoy frontend work the most: creating layouts, polishing interactions, and making pages feel smooth on every device. I also like connecting the frontend with Firebase, MongoDB, and Express so the full product feels alive.",
+    "Outside programming, I enjoy exploring new technology, watching tutorials, playing sports, and spending quiet time improving my skills. I believe consistency, patience, and clean thinking are the best tools a developer can carry."
+  ],
+  "traits": ["Responsive UI", "Clean Code", "Problem Solving"]
+}

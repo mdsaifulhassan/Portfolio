@@ -1,0 +1,35 @@
+[
+  {
+    "id": "travel-buddy",
+    "name": "Travel Buddy",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80",
+    "stack": ["React", "Tailwind CSS", "Firebase", "React Router"],
+    "summary": "A travel planning platform where users can discover tours, save destinations, and book guided experiences.",
+    "live": "https://portfolio-toukir048.netlify.app/",
+    "github": "https://github.com/",
+    "challenges": "The main challenge was keeping the destination cards responsive while preserving clean spacing for long tour names and price information.",
+    "improvements": "Add payment integration, user reviews, a dashboard for tour managers, and stronger filtering by location and budget."
+  },
+  {
+    "id": "task-flow",
+    "name": "Task Flow",
+    "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=80",
+    "stack": ["React", "DaisyUI", "Node.js", "MongoDB"],
+    "summary": "A productivity dashboard for organizing daily tasks, tracking progress, and keeping team priorities visible.",
+    "live": "https://portfolio-toukir048.netlify.app/",
+    "github": "https://github.com/",
+    "challenges": "Designing a smooth task status flow took careful state management so cards could move without losing priority metadata.",
+    "improvements": "Add drag-and-drop ordering, calendar sync, notification reminders, and a collaborative workspace view."
+  },
+  {
+    "id": "food-corner",
+    "name": "Food Corner",
+    "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80",
+    "stack": ["React", "Tailwind CSS", "Express", "Vercel"],
+    "summary": "A restaurant-style web app with featured dishes, menu categories, customer feedback, and online reservation flow.",
+    "live": "https://portfolio-toukir048.netlify.app/",
+    "github": "https://github.com/",
+    "challenges": "The hardest part was balancing rich food photography with fast loading and readable content across mobile screens.",
+    "improvements": "Add cart checkout, table availability, admin menu editing, and customer order history."
+  }
+]

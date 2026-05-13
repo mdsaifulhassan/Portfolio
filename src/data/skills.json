@@ -1,0 +1,24 @@
+[
+  {
+    "group": "Frontend",
+    "items": [
+      { "name": "HTML5", "icon": "html", "level": 95 },
+      { "name": "CSS3", "icon": "css", "level": 90 },
+      { "name": "JavaScript", "icon": "javascript", "level": 86 },
+      { "name": "React", "icon": "react", "level": 88 },
+      { "name": "Tailwind CSS", "icon": "tailwind", "level": 92 },
+      { "name": "DaisyUI", "icon": "daisyui", "level": 85 }
+    ]
+  },
+  {
+    "group": "Backend and Tools",
+    "items": [
+      { "name": "Node.js", "icon": "node", "level": 76 },
+      { "name": "Express", "icon": "express", "level": 74 },
+      { "name": "MongoDB", "icon": "mongodb", "level": 78 },
+      { "name": "Firebase", "icon": "firebase", "level": 82 },
+      { "name": "GitHub", "icon": "github", "level": 86 },
+      { "name": "Netlify", "icon": "netlify", "level": 84 }
+    ]
+  }
+]

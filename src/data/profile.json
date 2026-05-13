@@ -1,0 +1,27 @@
+{
+  "name": "Md Saiful Hassan",
+  "brand": "Saiful",
+  "designation": "Frontend Developer",
+  "headline": "I build clean, responsive web experiences.",
+  "intro": "I am a passionate web developer focused on React, Tailwind CSS, clean UI, and practical project development. I enjoy building websites that are simple, fast, and comfortable to use on every device.",
+  "location": "Bangladesh",
+  "email": "saiful@example.com",
+  "phone": "+880 1700 000000",
+  "whatsapp": "+880 1700 000000",
+  "resume": "/resume.pdf",
+  "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80",
+  "stats": [
+    { "value": "12+", "label": "Completed Projects" },
+    { "value": "2+", "label": "Years Learning" },
+    { "value": "8+", "label": "Core Skills" }
+  ],
+  "socials": [
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/md-saiful-hassan-151b09197"
+    },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/" },
+    { "name": "Facebook", "icon": "facebook", "url": "https://facebook.com/" }
+  ]
+}
